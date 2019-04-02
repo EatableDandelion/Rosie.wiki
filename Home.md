@@ -18,7 +18,8 @@ int, float, boolean, string
 `y = x;`
 
 ## Function call:
-`x = print(2.0);`
+`x = add(2.0, 3.0);`
+`print(x);`
 
 ## Commenting:
 `# x = 1; 
@@ -32,5 +33,5 @@ int, float, boolean, string
 `position = Position(1.0, 2.0, 3.0);`
 
 ## Access/set member
-`w = position.x`
+`w = position.x;`
 `position.x = 4.0;`
