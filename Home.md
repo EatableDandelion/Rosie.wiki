@@ -13,9 +13,12 @@ int, float, boolean, string
 `print`
 
 ## Define variables (notice that the type is implicitly defined):
-`x = 1;`
+`x = 1.0;`
 `y;`
 `y = x;`
+
+## But if not writing the type bothers you:
+`float x = 1.0` also works!
 
 ## Function call:
 `x = add(2.0, 3.0);`
