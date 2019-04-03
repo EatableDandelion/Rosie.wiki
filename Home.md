@@ -18,7 +18,7 @@ int, float, boolean, string
 `y = x;`
 
 ## But if not writing the type bothers you:
-`float x = 1.0` also works!
+`float x = 1.0;` also works!
 
 ## Function call:
 `x = add(2.0, 3.0);`
