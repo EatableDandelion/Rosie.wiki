@@ -38,3 +38,6 @@ int, float, boolean, string
 ## Access/set member
 `w = position.x;`
 `position.x = 4.0;`
+
+## Alternative to define classes:
+`x = {a = 2.0, b = 6, y = {c = 7.0, d = 8.0}, e = 21.0};`
