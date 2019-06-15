@@ -24,10 +24,13 @@ int, float, boolean, string
 `x = add(2.0, 3.0);`
 `print(x);`
 
-## Commenting:
+## Inline commenting:
 `# x = 1; 
+
+## Multi-line commenting:
+`## x = 1; 
  `
-   `next line still commented #`
+ `next line still commented #`
 
 ## Define a new type (only pure object structures for now):
 `define Position(float x, float y, float z);`
