@@ -43,4 +43,4 @@ int, float, boolean, string
 `{`
 `=> a+b;`
 `=> a-b;`
-`}`
+`};`
