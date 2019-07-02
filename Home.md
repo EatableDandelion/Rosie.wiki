@@ -41,6 +41,6 @@ int, float, boolean, string
 ## Define function (can return as many result with "=>" as necessary): 
 `myFunc(a, b) = `
 `{`
-`=> a+b`
-`=> a-b`
+`=> a+b;`
+`=> a-b;`
 `}`
