@@ -32,15 +32,15 @@ int, float, boolean, string
  `
  `next line still commented #`
 
-## Define a new type (only pure object structures for now):
-`define Position(float x, float y, float z);`
-
-## Instantiate a non-primitive type (again, implicitly defined type):
-`position = Position(1.0, 2.0, 3.0);`
+## Define scope:
+`x = {a = 2.0; b = 6; e = 21.0;};`
 
 ## Access/set member
-`w = position.x;`
-`position.x = 4.0;`
+`w = x.a;`
 
-## Alternative to define classes:
-`x = {a = 2.0; b = 6; e = 21.0;};`
+## Define function (can return as many result with "=>" as necessary): 
+`myFunc(a, b) = `
+`{`
+`=> a+b`
+`=> a-b`
+`}`
