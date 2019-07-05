@@ -12,13 +12,9 @@ int, float, boolean, string
 ## Reserved functions:
 `print`
 
-## Define variables (notice that the type is implicitly defined):
+## Define variables (type is implicitly defined):
 `x = 1.0;`
-`y;`
 `y = x;`
-
-## But if not writing the type bothers you:
-`float x = 1.0;` also works!
 
 ## Function call:
 `x = add(2.0, 3.0);`
@@ -33,12 +29,16 @@ int, float, boolean, string
  `next line still commented #`
 
 ## Define scope:
-`x = {a = 2.0; b = 6; e = 21.0;};`
+`x = {a = 2.0; b = 6; c = { d = 21.0; };};`
+
+## Variable access outside of scope (example below should print 21):
+`y = 21`
+`x = {a = 2.0; b = y; print(b);};`
 
 ## Access/set member
 `w = x.a;`
 
-## Define function (can return as many result with "=>" as necessary): 
+## To be implemented - Define function (can return as many result with "=>" as necessary): 
 `myFunc(a, b) = `
 `{`
 `=> a+b;`
