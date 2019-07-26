@@ -30,6 +30,9 @@ int, float, boolean, string
 
 ## Define scope:
 `x = {a = 2.0; b = 6; c = { d = 21.0; };};`
+`y = {2.0, a, c};`
+
+## Note on the terminators: can be either a comma or a semicolon
 
 ## Variable access outside of scope (example below should print 21):
 `y = 21`
@@ -37,6 +40,7 @@ int, float, boolean, string
 
 ## Access/set member
 `w = x.a;`
+`w = x.2;` for access of third element of array
 
 ## To be implemented - Define function (can return as many result with "=>" as necessary): 
 `myFunc(a, b) = `
