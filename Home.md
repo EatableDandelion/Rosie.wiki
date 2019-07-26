@@ -37,6 +37,8 @@ int, float, boolean, string
 
 ## Note on the terminators: can be either a comma or a semicolon
 
+## Note on the scope/arrays termination: The last statement does not need a terminator, the } is considered as a terminator
+
 ## Variable access outside of scope (example below should print 21):
 `y = 21`
 `x = {a = 2.0; b = y; print(b);};`
