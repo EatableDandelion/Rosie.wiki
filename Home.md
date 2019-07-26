@@ -32,7 +32,7 @@ int, float, boolean, string
 `x = {a = 2.0; b = 6; c = { d = 21.0; };};`
 
 ## Define array: (an array is a considered a type of scope with anonymous variable names. The access keys are the indices).
-`y = {2.0, a, c};`
+`y = (2.0, a, c);`
 `b = y.1;`
 
 ## Note on the terminators: can be either a comma or a semicolon
