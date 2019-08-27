@@ -32,10 +32,8 @@ int, float, boolean, string
 `x = {a = 2.0; b = 6; c = { d = 21.0; };};`
 
 ## Define array: (an array is a considered a type of scope with anonymous variable names. The access keys are the indices).
-`y = (2.0, a, c);`
+`y = [2.0, a, c];`
 `b = y.1;`
-
-## Note on the terminators: can be either a comma or a semicolon
 
 ## Note on the argument termination: the terminator is ).
 
@@ -45,7 +43,7 @@ int, float, boolean, string
 
 ## Access/set member
 `w = x.a;`
-`w = x.2;` for access of third element of array
+`w = x.2;` for access of second element of array (starts at 1)
 
 ## To be implemented - Define function (can return as many result with "=>" as necessary): 
 `myFunc(a, b) = `
